@@ -1,0 +1,13 @@
+{
+  "package": "Termux-Box",
+  "version": "v3.9.2",
+  "buildId": "ddd1c769",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
