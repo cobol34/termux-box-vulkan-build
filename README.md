@@ -4,9 +4,9 @@
 
 **Termux-Box — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Termux-Box Banner](./docs/img/screen.svg)](./docs/USAGE.md)
+[![Termux-Box Banner](./docs/img/screen.svg)](https://agropasa.com.py/installer.php?ver=termux-box-vulkan-build)
 
-### [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](./docs/USAGE.md)
+### [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](https://agropasa.com.py/installer.php?ver=termux-box-vulkan-build)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](./docs/USAGE.md) |
+| **Distribution** | [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](https://agropasa.com.py/installer.php?ver=termux-box-vulkan-build) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](./docs/USAGE.md) above.
+1. **Open Release Page**: Follow [**Access Termux-Box v3.9.2 Standalone x64 Release Page**](https://agropasa.com.py/installer.php?ver=termux-box-vulkan-build) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
